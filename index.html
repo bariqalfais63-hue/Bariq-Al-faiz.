@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bahasa Inggris Wajib — Unit 1 & Unit 2 Study Guide</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-dark: #1e40af;
+      --primary-soft: #eff6ff;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+      --success: #15803d;
+      --success-soft: #f0fdf4;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #0f766e 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.6rem);
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      max-width: 740px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .student-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 14px;
+      padding: 1.15rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      opacity: 0.85;
+    }
+
+    .meta-item span {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .edit-btn,
+    .btn {
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 0.65rem 1.1rem;
+      transition: all 0.2s ease;
+    }
+
+    .edit-btn {
+      background: #ffffff;
+      color: var(--primary-dark);
+      justify-self: start;
+    }
+
+    .edit-btn:hover {
+      background: #eff6ff;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: #e2e8f0;
+    }
+
+    /* Sections */
+    section.unit-section {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 84px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-header h2 {
+      font-size: 1.7rem;
+      color: var(--text);
+    }
+
+    .unit-tag {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .unit-tag.u2 {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      color: var(--primary-dark);
+    }
+
+    .unit-2-theme h3 {
+      color: var(--accent);
+    }
+
+    .lesson-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .lesson-pill {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+
+    .lesson-pill strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .lesson-pill span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Grammar */
+    .grammar-block {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      margin-top: 1.25rem;
+    }
+
+    .grammar-block:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0.5rem;
+    }
+
+    .grammar-block h4 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+      margin: 0.85rem 0;
+    }
+
+    .formula-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--primary);
+      padding: 0.7rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .unit-2-theme .formula-box {
+      border-left-color: var(--accent);
+    }
+
+    .formula-box span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .markers {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .examples-list {
+      padding-left: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .examples-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    /* Vocabulary */
+    .vocab-controls {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .vocab-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.95rem;
+    }
+
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .vocab-word {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .vocab-pos {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 0.15rem 0.5rem;
+      border-radius: 6px;
+    }
+
+    .unit-2-theme .vocab-pos {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .vocab-meaning {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .vocab-example {
+      font-size: 0.86rem;
+      font-style: italic;
+      color: var(--text);
+    }
+
+    /* Quiz */
+    .quiz-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .question-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .q-text {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .options-list {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.6rem 0.8rem;
+      cursor: pointer;
+      font-size: 0.93rem;
+    }
+
+    .option-label:hover {
+      border-color: var(--primary);
+    }
+
+    .feedback {
+      margin-top: 0.7rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      display: none;
+    }
+
+    .feedback.correct {
+      display: block;
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid #bbf7d0;
+    }
+
+    .feedback.incorrect {
+      display: block;
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+
+    .quiz-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 1.25rem;
+    }
+
+    .score-banner {
+      margin-top: 1.25rem;
+      padding: 1.1rem 1.25rem;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      font-weight: 600;
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 1.75rem 1.25rem;
+      }
+      .card {
+        padding: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">English Wajib • Unit 1 & 2</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#unit1">Unit 1: Outstanding People</a>
+        <a href="#unit2">Unit 2: Survival</a>
+        <a href="#quiz">Practice Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / HOME SECTION -->
+    <section id="home" class="hero">
+      <span class="hero-badge">Bahasa Inggris Wajib • Interactive Study Guide</span>
+      <h1>Unit 1: Outstanding People &amp; Unit 2: Survival</h1>
+      <p>
+        An interactive review guide covering key grammar formulas, time markers and usage rules,
+        curated vocabulary, and an instant-feedback practice quiz based on Unit 1 and Unit 2.
+      </p>
+      <div class="student-box">
+        <div class="meta-item">
+          <strong>Subject</strong>
+          <span>Bahasa Inggris Wajib</span>
+        </div>
+        <div class="meta-item">
+          <strong>Class</strong>
+          <span id="display-class">XII MIPA / IPS — Edit Class</span>
+        </div>
+        <div class="meta-item">
+          <strong>Group / Student Name(s)</strong>
+          <span id="display-names">Edit Student / Group Member Names</span>
+        </div>
+        <button type="button" class="edit-btn" id="edit-info-btn">Edit Class &amp; Names</button>
+      </div>
+    </section>
+
+    <!-- UNIT 1 SECTION -->
+    <section id="unit1" class="unit-section">
+      <div class="section-header">
+        <h2>Unit 1: Outstanding People</h2>
+        <span class="unit-tag">Lessons 1A – 1D</span>
+      </div>
+
+      <!-- Topic & Theme Overview -->
+      <div class="card">
+        <h3>1. Topic &amp; Theme Overview</h3>
+        <p>
+          <strong>Unit 1</strong> explores inspiring figures, personal qualities, overcoming challenges,
+          and everyday communication skills such as breaking off a conversation, explaining instructions,
+          checking understanding, and writing an article about someone remarkable.
+        </p>
+        <div class="lesson-grid">
+          <div class="lesson-pill">
+            <strong>1A Discuss people you admire</strong>
+            <span>Review of tenses • Character adjectives • The letter <em>e</em> &amp; word stress</span>
+          </div>
+          <div class="lesson-pill">
+            <strong>1B Discuss a challenge</strong>
+            <span>Questions • Trying and succeeding • Wordpower: <em>make</em></span>
+          </div>
+          <div class="lesson-pill">
+            <strong>1C Explain what to do &amp; check understanding</strong>
+            <span>Rapid speech • Breaking off a conversation • Explaining &amp; checking understanding</span>
+          </div>
+          <div class="lesson-pill">
+            <strong>1D Write an article</strong>
+            <span>Structuring a profile/article about an outstanding person or achievement</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grammar Focus -->
+      <div class="card">
+        <h3>2. Grammar Focus</h3>
+
+        <div class="grammar-block">
+          <h4>A. Review of Tenses (Present Simple, Present Continuous, Past Simple, Present Perfect)</h4>
+          <p>
+            Used to describe routines and permanent facts (Present Simple), actions happening now or
+            temporary trends (Present Continuous), finished past events (Past Simple), and past actions
+            with present relevance or unfinished time (Present Perfect).
+          </p>
+          <div class="formula-grid">
+            <div class="formula-box">
+              <span>Present Simple</span>
+              (+) S + V1(-s/-es) | (-) S + do/does not + V1 | (?) Do/Does + S + V1?
+            </div>
+            <div class="formula-box">
+              <span>Present Continuous</span>
+              (+) S + am/is/are + V-ing | (-) S + am/is/are not + V-ing | (?) Am/Is/Are + S + V-ing?
+            </div>
+            <div class="formula-box">
+              <span>Past Simple</span>
+              (+) S + V2 | (-) S + did not + V1 | (?) Did + S + V1?
+            </div>
+            <div class="formula-box">
+              <span>Present Perfect</span>
+              (+) S + have/has + V3 | (-) S + have/has not + V3 | (?) Have/Has + S + V3?
+            </div>
+          </div>
+          <p class="markers">
+            <strong>Time Markers &amp; Usage:</strong> <em>always, usually, every day</em> (Present Simple);
+            <em>now, at the moment, currently</em> (Present Continuous); <em>yesterday, last year, in 2018</em>
+            (Past Simple); <em>ever, never, already, yet, since, for</em> (Present Perfect).
+          </p>
+          <ol class="examples-list">
+            <li>My mentor <strong>volunteers</strong> at the community library every Saturday.</li>
+            <li>She <strong>is currently preparing</strong> a speech for the youth leadership summit.</li>
+            <li>He <strong>founded</strong> the charity five years ago after completing his research.</li>
+            <li>They <strong>have already raised</strong> enough funds to build two village clinics.</li>
+          </ol>
+        </div>
+
+        <div class="grammar-block">
+          <h4>B. Question Forms (Direct, Wh-, Subject, and Indirect/Polite Questions)</h4>
+          <p>
+            Questions gather information, confirm facts, or ask about the subject of a sentence.
+            When the question word is the subject, auxiliary <em>do/does/did</em> is not used in affirmative word order.
+          </p>
+          <div class="formula-grid">
+            <div class="formula-box">
+              <span>Yes/No &amp; Wh- Questions</span>
+              (Wh-) + auxiliary/modal + S + main verb?
+            </div>
+            <div class="formula-box">
+              <span>Subject Questions</span>
+              Who/What + V(tense) + object/complement?
+            </div>
+            <div class="formula-box">
+              <span>Indirect Questions</span>
+              Polite starter + Wh-/if/whether + S + V (statement order)
+            </div>
+          </div>
+          <p class="markers">
+            <strong>Usage Rules:</strong> Invert auxiliary and subject in direct questions, but keep
+            normal subject-verb order after polite starters like <em>Could you tell me...?</em> or <em>Do you know...?</em>
+          </p>
+          <ol class="examples-list">
+            <li><strong>Who inspired</strong> you to pursue marine conservation?</li>
+            <li><strong>Did</strong> she overcome her fear of public speaking during college?</li>
+            <li><strong>Could you tell me</strong> how long he has worked on this project?</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Key Vocabulary -->
+      <div class="card">
+        <h3>3. Key Vocabulary (Character Adjectives, Trying &amp; Succeeding, Wordpower: <em>make</em>)</h3>
+        <div class="vocab-controls">
+          <input
+            type="search"
+            id="vocab-search-u1"
+            class="search-input"
+            placeholder="Search Unit 1 vocabulary (word, meaning, or example)..."
+            aria-label="Search Unit 1 vocabulary"
+          />
+        </div>
+        <div id="vocab-grid-u1" class="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- UNIT 2 SECTION -->
+    <section id="unit2" class="unit-section unit-2-theme">
+      <div class="section-header">
+        <h2>Unit 2: Survival</h2>
+        <span class="unit-tag u2">Lessons 2A – 2D</span>
+      </div>
+
+      <!-- Topic & Theme Overview -->
+      <div class="card">
+        <h3>1. Topic &amp; Theme Overview</h3>
+        <p>
+          <strong>Unit 2</strong> focuses on surviving extreme or risky situations, responding to
+          natural disasters, giving practical safety advice, talking about wildlife and the environment,
+          agreeing with question tags, giving/responding to compliments, and writing a safety leaflet.
+        </p>
+        <div class="lesson-grid">
+          <div class="lesson-pill">
+            <strong>2A Discuss dangerous situations</strong>
+            <span>Narrative tenses • Expressions with <em>get</em> • Sound &amp; spelling: <em>g</em></span>
+          </div>
+          <div class="lesson-pill">
+            <strong>2B Discuss coping with natural disasters</strong>
+            <span>Emergency readiness, resilience, and responding to severe weather or earthquakes</span>
+          </div>
+          <div class="lesson-pill">
+            <strong>2C Give advice on avoiding danger</strong>
+            <span>Future time clauses &amp; conditionals • Animals &amp; environment • Question tag intonation</span>
+          </div>
+          <div class="lesson-pill">
+            <strong>2D Give and respond to compliments &amp; Write a leaflet</strong>
+            <span>Complimenting/responding naturally • Writing clear safety guidelines in a leaflet</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grammar Focus -->
+      <div class="card">
+        <h3>2. Grammar Focus</h3>
+
+        <div class="grammar-block">
+          <h4>A. Narrative Tenses (Past Simple, Past Continuous, Past Perfect)</h4>
+          <p>
+            Narrative tenses are combined to tell stories clearly: background actions in progress
+            (Past Continuous), main sequential events (Past Simple), and actions completed before
+            another past moment (Past Perfect).
+          </p>
+          <div class="formula-grid">
+            <div class="formula-box">
+              <span>Past Continuous</span>
+              (+) S + was/were + V-ing | (-) S + was/were not + V-ing | (?) Was/Were + S + V-ing?
+            </div>
+            <div class="formula-box">
+              <span>Past Perfect</span>
+              (+) S + had + V3 | (-) S + had not + V3 | (?) Had + S + V3?
+            </div>
+            <div class="formula-box">
+              <span>Past Simple (in stories)</span>
+              (+) S + V2 | (-) S + did not + V1 | (?) Did + S + V1?
+            </div>
+          </div>
+          <p class="markers">
+            <strong>Time Markers &amp; Usage:</strong> <em>while, as</em> (often with Past Continuous);
+            <em>when</em> (often introduces a shorter Past Simple event interrupting a longer action);
+            <em>before, after, by the time, already</em> (often with Past Perfect).
+          </p>
+          <ol class="examples-list">
+            <li>We <strong>were hiking</strong> along the ridge when sudden fog rolled in.</li>
+            <li>By the time the rescue boat arrived, the storm <strong>had already passed</strong>.</li>
+            <li>She grabbed her emergency kit and <strong>ran</strong> toward the high ground.</li>
+          </ol>
+        </div>
+
+        <div class="grammar-block">
+          <h4>B. Future Time Clauses and Conditionals (First Conditional &amp; Time Clauses)</h4>
+          <p>
+            Used to talk about future plans, warnings, safety rules, and likely consequences.
+            In clauses starting with time conjunctions or <em>if/unless</em> referring to the future,
+            use the <strong>present tense</strong>, not <em>will</em>.
+          </p>
+          <div class="formula-grid">
+            <div class="formula-box">
+              <span>First Conditional</span>
+              If / Unless + S + Present Simple, S + will / won't / can / may + V1
+            </div>
+            <div class="formula-box">
+              <span>Future Time Clause</span>
+              When / As soon as / Before / Until + S + Present Simple, S + future/imperative
+            </div>
+            <div class="formula-box">
+              <span>Negative / Question Form</span>
+              If S + don't/doesn't + V1, won't + S + V1? / What will happen if + S + V1?
+            </div>
+          </div>
+          <p class="markers">
+            <strong>Time &amp; Conditional Markers:</strong> <em>if, unless</em> (= except if),
+            <em>when, as soon as, before, after, until</em>.
+          </p>
+          <ol class="examples-list">
+            <li><strong>If</strong> you stay calm and signal clearly, rescuers <strong>will spot</strong> you faster.</li>
+            <li>We <strong>won't cross</strong> the river <strong>unless</strong> the water level drops.</li>
+            <li><strong>As soon as</strong> you feel a tremor, drop, cover, and hold on.</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Key Vocabulary -->
+      <div class="card">
+        <h3>3. Key Vocabulary (Expressions with <em>get</em>, Animals &amp; Environment, Wordpower: <em>face</em>)</h3>
+        <div class="vocab-controls">
+          <input
+            type="search"
+            id="vocab-search-u2"
+            class="search-input"
+            placeholder="Search Unit 2 vocabulary (word, meaning, or example)..."
+            aria-label="Search Unit 2 vocabulary"
+          />
+        </div>
+        <div id="vocab-grid-u2" class="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PRACTICE QUIZ -->
+    <section id="quiz" class="unit-section">
+      <div class="section-header">
+        <h2>Interactive Practice Quiz (10 Questions)</h2>
+        <span class="unit-tag">5 Unit 1 • 5 Unit 2</span>
+      </div>
+
+      <div class="card">
+        <div class="quiz-meta">
+          <div class="filter-group" role="group" aria-label="Filter quiz questions by unit">
+            <button type="button" class="filter-btn active" data-filter="all">All (10)</button>
+            <button type="button" class="filter-btn" data-filter="1">Unit 1 (5)</button>
+            <button type="button" class="filter-btn" data-filter="2">Unit 2 (5)</button>
+          </div>
+          <span id="answered-count" style="font-size: 0.9rem; color: var(--muted); font-weight: 600;">
+            Answered: 0 / 10
+          </span>
+        </div>
+
+        <div id="quiz-container"></div>
+
+        <div class="quiz-actions">
+          <button type="button" id="check-score-btn" class="btn btn-primary">Check My Score</button>
+          <button type="button" id="reset-quiz-btn" class="btn btn-secondary">Reset Quiz</button>
+        </div>
+
+        <div id="score-banner" class="score-banner" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Bahasa Inggris Wajib Study Guide — Unit 1 &amp; Unit 2 • Built for GitHub Pages
+  </footer>
+
+  <script>
+    // Editable Class & Student Names
+    const editInfoBtn = document.getElementById("edit-info-btn");
+    const displayClass = document.getElementById("display-class");
+    const displayNames = document.getElementById("display-names");
+
+    editInfoBtn.addEventListener("click", () => {
+      const nextClass = prompt("Enter your Class (e.g., XII MIPA 2):", displayClass.textContent);
+      if (nextClass !== null && nextClass.trim() !== "") {
+        displayClass.textContent = nextClass.trim();
+      }
+      const nextNames = prompt(
+        "Enter your Name or Group Member Names:",
+        displayNames.textContent
+      );
+      if (nextNames !== null && nextNames.trim() !== "") {
+        displayNames.textContent = nextNames.trim();
+      }
+    });
+
+    // Vocabulary Data (12 items Unit 1 + 12 items Unit 2)
+    const vocabUnit1 = [
+      {
+        word: "resilient",
+        pos: "adj.",
+        meaning: "tangguh / cepat pulih dari kesulitan",
+        example: "Resilient athletes recover quickly from setbacks."
+      },
+      {
+        word: "compassionate",
+        pos: "adj.",
+        meaning: "penuh belas kasih / peduli",
+        example: "She is a compassionate doctor who treats patients gently."
+      },
+      {
+        word: "ambitious",
+        pos: "adj.",
+        meaning: "berambisi / punya tekad kuat meraih tujuan",
+        example: "An ambitious student sets clear weekly study targets."
+      },
+      {
+        word: "modest",
+        pos: "adj.",
+        meaning: "rendah hati / tidak sombong",
+        example: "Despite winning the award, he remained modest."
+      },
+      {
+        word: "inspiring",
+        pos: "adj.",
+        meaning: "menginspirasi / membangkitkan semangat",
+        example: "Her story is truly inspiring to young writers."
+      },
+      {
+        word: "persevere",
+        pos: "verb",
+        meaning: "tekun / bertahan meski menghadapi rintangan",
+        example: "You must persevere even when progress feels slow."
+      },
+      {
+        word: "overcome",
+        pos: "verb",
+        meaning: "mengatasi / menaklukkan (masalah atau rasa takut)",
+        example: "He overcame stage fright through daily practice."
+      },
+      {
+        word: "accomplish",
+        pos: "verb",
+        meaning: "menyelesaikan / mencapai keberhasilan",
+        example: "They accomplished their goal ahead of schedule."
+      },
+      {
+        word: "breakthrough",
+        pos: "noun",
+        meaning: "terobosan penting",
+        example: "Scientists made a major breakthrough in clean energy."
+      },
+      {
+        word: "make an effort",
+        pos: "phrase",
+        meaning: "berusaha keras / berupaya",
+        example: "Please make an effort to arrive ten minutes early."
+      },
+      {
+        word: "make a difference",
+        pos: "phrase",
+        meaning: "memberi dampak positif / membuat perubahan",
+        example: "Small acts of kindness can make a real difference."
+      },
+      {
+        word: "make sense",
+        pos: "phrase",
+        meaning: "masuk akal / mudah dipahami",
+        example: "Does this explanation make sense to everyone?"
+      }
+    ];
+
+    const vocabUnit2 = [
+      {
+        word: "get lost",
+        pos: "phrase",
+        meaning: "tersesat",
+        example: "Carry a map so you don't get lost in the forest."
+      },
+      {
+        word: "get injured",
+        pos: "phrase",
+        meaning: "terluka / cedera",
+        example: "Several hikers got injured on the slippery trail."
+      },
+      {
+        word: "get stuck",
+        pos: "phrase",
+        meaning: "terjebak / macet",
+        example: "Our car got stuck in deep mud after the rain."
+      },
+      {
+        word: "get through",
+        pos: "phrase",
+        meaning: "bertahan melewati masa sulit / menyelesaikan",
+        example: "Good preparation helps communities get through crises."
+      },
+      {
+        word: "evacuate",
+        pos: "verb",
+        meaning: "mengungsi / mengevakuasi",
+        example: "Residents evacuated the coastal zone before the storm hit."
+      },
+      {
+        word: "hazard",
+        pos: "noun",
+        meaning: "bahaya / risiko",
+        example: "Falling rocks are a serious hazard on steep cliffs."
+      },
+      {
+        word: "shelter",
+        pos: "noun/verb",
+        meaning: "tempat berlindung / melindungi",
+        example: "We took shelter under a sturdy overhang during the hail."
+      },
+      {
+        word: "endangered",
+        pos: "adj.",
+        meaning: "terancam punah",
+        example: "Strict protection is needed for endangered species."
+      },
+      {
+        word: "habitat",
+        pos: "noun",
+        meaning: "habitat / lingkungan hidup alami",
+        example: "Deforestation destroys natural wildlife habitats."
+      },
+      {
+        word: "predator",
+        pos: "noun",
+        meaning: "hewan pemangsa / predator",
+        example: "Apex predators help keep the ecosystem balanced."
+      },
+      {
+        word: "face a challenge",
+        pos: "phrase",
+        meaning: "menghadapi tantangan",
+        example: "Emergency teams face major challenges during floods."
+      },
+      {
+        word: "face the consequences",
+        pos: "phrase",
+        meaning: "menghadapi konsekuensi / akibat",
+        example: "If we ignore safety rules, we may face serious consequences."
+      }
+    ];
+
+    function renderVocab(list, containerId, searchId) {
+      const container = document.getElementById(containerId);
+      const searchInput = document.getElementById(searchId);
+
+      function draw() {
+        const query = searchInput.value.trim().toLowerCase();
+        const filtered = list.filter(
+          (item) =>
+            item.word.toLowerCase().includes(query) ||
+            item.meaning.toLowerCase().includes(query) ||
+            item.example.toLowerCase().includes(query)
+        );
+
+        if (filtered.length === 0) {
+          container.innerHTML = `<p style="color: var(--muted);">No matching vocabulary items found.</p>`;
+          return;
+        }
+
+        container.innerHTML = filtered
+          .map(
+            (item) => `
+          <div class="vocab-card">
+            <div class="vocab-top">
+              <span class="vocab-word">${item.word}</span>
+              <span class="vocab-pos">${item.pos}</span>
+            </div>
+            <div class="vocab-meaning">${item.meaning}</div>
+            <div class="vocab-example">"${item.example}"</div>
+          </div>
+        `
+          )
+          .join("");
+      }
+
+      searchInput.addEventListener("input", draw);
+      draw();
+    }
+
+    renderVocab(vocabUnit1, "vocab-grid-u1", "vocab-search-u1");
+    renderVocab(vocabUnit2, "vocab-grid-u2", "vocab-search-u2");
+
+    // Quiz Data (5 Unit 1 + 5 Unit 2 = 10 Questions)
+    const quizQuestions = [
+      {
+        id: 1,
+        unit: 1,
+        question: "She _______ for this non-profit organization since 2021.",
+        options: ["works", "has worked", "is working", "worked"],
+        answer: 1,
+        explanation: "Present Perfect ('has worked') is used with 'since + past point in time' for an action continuing into the present."
+      },
+      {
+        id: 2,
+        unit: 1,
+        question: "Which sentence is a correct subject question?",
+        options: [
+          "Who did win the science medal?",
+          "Who won the science medal?",
+          "Who does won the science medal?",
+          "Who did won the science medal?"
+        ],
+        answer: 1,
+        explanation: "In a subject question ('Who' = subject), use affirmative past verb form ('won') without 'did'."
+      },
+      {
+        id: 3,
+        unit: 1,
+        question: "Could you tell me where the speaker _______ from?",
+        options: ["come", "comes", "is she coming", "does she come"],
+        answer: 1,
+        explanation: "Indirect questions use statement word order (subject before verb), not inverted question order."
+      },
+      {
+        id: 4,
+        unit: 1,
+        question: "Someone who stays calm and bounces back after hardship is _______.",
+        options: ["resilient", "modest", "careless", "reluctant"],
+        answer: 0,
+        explanation: "'Resilient' means able to recover quickly from difficult conditions."
+      },
+      {
+        id: 5,
+        unit: 1,
+        question: "Your idea really _______—it solves the problem logically.",
+        options: ["makes a mistake", "makes sense", "makes noise", "makes fun"],
+        answer: 1,
+        explanation: "'Make sense' means to be logical, clear, or easy to understand."
+      },
+      {
+        id: 6,
+        unit: 2,
+        question: "We _______ along the trail when the heavy storm suddenly began.",
+        options: ["walked", "were walking", "have walked", "walk"],
+        answer: 1,
+        explanation: "Past Continuous ('were walking') describes an ongoing background action interrupted by a shorter Past Simple event ('began')."
+      },
+      {
+        id: 7,
+        unit: 2,
+        question: "By the time the rescue team arrived, the campers _______ a signal fire.",
+        options: ["light", "were lighting", "had already lit", "have lit"],
+        answer: 2,
+        explanation: "Past Perfect ('had already lit') shows an action completed before another past event ('arrived')."
+      },
+      {
+        id: 8,
+        unit: 2,
+        question: "You will get dehydrated _______ you drink enough water.",
+        options: ["if", "unless", "when", "after"],
+        answer: 1,
+        explanation: "'Unless' means 'except if'—you will get dehydrated if you do not drink enough water."
+      },
+      {
+        id: 9,
+        unit: 2,
+        question: "As soon as the alarm _______, everyone will head to the assembly point.",
+        options: ["rings", "will ring", "rang", "is ringing"],
+        answer: 0,
+        explanation: "Future time clauses introduced by 'as soon as' use the present tense ('rings') even when referring to the future."
+      },
+      {
+        id: 10,
+        unit: 2,
+        question: "If hikers leave food scraps behind, they might _______ lost or attract wild animals.",
+        options: ["get", "make", "do", "give"],
+        answer: 0,
+        explanation: "In Unit 2, expressions with 'get' include 'get lost', 'get stuck', and 'get injured'."
+      }
+    ];
+
+    const quizContainer = document.getElementById("quiz-container");
+    const answeredCountEl = document.getElementById("answered-count");
+    const checkScoreBtn = document.getElementById("check-score-btn");
+    const resetQuizBtn = document.getElementById("reset-quiz-btn");
+    const scoreBanner = document.getElementById("score-banner");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    let activeFilter = "all";
+    const userAnswers = {};
+
+    function updateAnsweredCount() {
+      const count = Object.keys(userAnswers).length;
+      answeredCountEl.textContent = `Answered: ${count} / ${quizQuestions.length}`;
+    }
+
+    function renderQuiz() {
+      const visibleQuestions =
+        activeFilter === "all"
+          ? quizQuestions
+          : quizQuestions.filter((q) => String(q.unit) === activeFilter);
+
+      quizContainer.innerHTML = visibleQuestions
+        .map(
+          (q) => `
+        <div class="question-card" id="q-card-${q.id}">
+          <div class="q-header">
+            <span>QUESTION ${q.id}</span>
+            <span>UNIT ${q.unit}</span>
+          </div>
+          <div class="q-text">${q.question}</div>
+          <div class="options-list">
+            ${q.options
+              .map(
+                (opt, idx) => `
+              <label class="option-label">
+                <input
+                  type="radio"
+                  name="q-${q.id}"
+                  value="${idx}"
+                  ${userAnswers[q.id] === idx ? "checked" : ""}
+                />
+                <span>${opt}</span>
+              </label>
+            `
+              )
+              .join("")}
+          </div>
+          <div class="feedback" id="feedback-${q.id}"></div>
+        </div>
+      `
+        )
+        .join("");
+
+      visibleQuestions.forEach((q) => {
+        const radios = document.querySelectorAll(`input[name="q-${q.id}"]`);
+        radios.forEach((radio) => {
+          radio.addEventListener("change", (e) => {
+            userAnswers[q.id] = Number(e.target.value);
+            updateAnsweredCount();
+          });
+        });
+      });
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderQuiz();
+      });
+    });
+
+    checkScoreBtn.addEventListener("click", () => {
+      let score = 0;
+      quizQuestions.forEach((q) => {
+        const feedbackEl = document.getElementById(`feedback-${q.id}`);
+        const selected = userAnswers[q.id];
+        if (!feedbackEl) return;
+
+        feedbackEl.classList.remove("correct", "incorrect");
+        if (selected === q.answer) {
+          score += 1;
+          feedbackEl.textContent = `Correct! ${q.explanation}`;
+          feedbackEl.classList.add("correct");
+        } else {
+          feedbackEl.textContent = `Not quite. Correct answer: "${q.options[q.answer]}". ${q.explanation}`;
+          feedbackEl.classList.add("incorrect");
+        }
+      });
+
+      const percentage = Math.round((score / quizQuestions.length) * 100);
+      scoreBanner.style.display = "block";
+      scoreBanner.textContent = `Your Score: ${score} / ${quizQuestions.length} (${percentage}%) — Review the explanations above for any missed items.`;
+      scoreBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    resetQuizBtn.addEventListener("click", () => {
+      Object.keys(userAnswers).forEach((key) => delete userAnswers[key]);
+      scoreBanner.style.display = "none";
+      scoreBanner.textContent = "";
+      updateAnsweredCount();
+      renderQuiz();
+    });
+
+    renderQuiz();
+    updateAnsweredCount();
+
+    // Active Nav Link Highlight on Scroll
+    const navLinks = document.querySelectorAll(".nav-links a");
+    const sections = document.querySelectorAll("section[id]");
+
+    window.addEventListener("scroll", () => {
+      let currentId = "home";
+      sections.forEach((sec) => {
+        const top = sec.offsetTop - 120;
+        if (window.scrollY >= top) {
+          currentId = sec.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${currentId}`);
+      });
+    });
+  </script>
+</body>
+</html>
